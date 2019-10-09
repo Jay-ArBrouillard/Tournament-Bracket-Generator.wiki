@@ -32,6 +32,11 @@ Feature branches are used to develop new features for the upcoming or a distant 
 
 ![](https://nvie.com/img/fb@2x.png)
 
+### Incorporating a finished feature on develop 
+Finished features may be merged into the develop branch and then deleted.
+
+![](https://nvie.com/img/merge-without-ff@2x.png)
+
 ## Hotfix branches 
 May branch off from:
 **master**
