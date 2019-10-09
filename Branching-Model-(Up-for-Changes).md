@@ -22,12 +22,10 @@ The different types of branches we may use are:
 * Hotfix branches
 
 ## Feature branches 
-May branch off from:
-**develop**
-Must merge back into:
-**develop**
-Branch naming convention:
-anything except master, develop, staging, or hotfix-*
+* May branch off from: **develop**
+* Must merge back into: **develop**
+* Branch naming convention: anything except master, develop, staging, or hotfix-*
+
 Feature branches are used to develop new features for the upcoming or a distant future release. The essence of a feature branch is that it exists as long as the feature is in development, but will eventually be merged back into develop (to definitely add the new feature to the upcoming release) or discarded (in case of a disappointing experiment).
 
 ![](https://nvie.com/img/fb@2x.png)
@@ -38,12 +36,9 @@ Finished features may be merged into the develop branch and then deleted.
 ![](https://nvie.com/img/merge-without-ff@2x.png)
 
 ## Hotfix branches 
-May branch off from:
-**master**
-Must merge back into:
-**develop** and **master**
-Branch naming convention:
-hotfix-*
+* May branch off from: **master**
+* Must merge back into: **develop** and **master**
+* Branch naming convention: hotfix-*
 Hotfix branches arise from the necessity to act immediately upon an undesired state of a live production version. When a critical bug in a production version must be resolved immediately, a hotfix branch may be branched off from the corresponding tag on the master branch that marks the production version.
 
 The essence is that work of team members (on the develop branch) can continue, while another person is preparing a quick production fix.
