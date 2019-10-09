@@ -21,3 +21,14 @@ Next to the main branches master and develop, our development model uses a varie
 The different types of branches we may use are:
 * Feature branches
 * Hotfix branches
+
+## Feature branches 
+May branch off from:
+**develop**
+Must merge back into:
+**develop**
+Branch naming convention:
+anything except master, develop, staging, or hotfix-*
+Feature branches are used to develop new features for the upcoming or a distant future release. The essence of a feature branch is that it exists as long as the feature is in development, but will eventually be merged back into develop (to definitely add the new feature to the upcoming release) or discarded (in case of a disappointing experiment).
+
+![](https://nvie.com/img/fb@2x.png)
