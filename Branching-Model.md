@@ -12,4 +12,4 @@ We consider origin/develop to be the main branch where the source code of HEAD a
 
 When the source code in the develop branch reaches a stable point and is ready to be released, all of the changes should be merged back into master somehow and then tagged with a release number.
 
-![](https://nvie.com/img/main-branches@2x.png)
+![](https://nvie.com/img/main-branches@1x.png)
