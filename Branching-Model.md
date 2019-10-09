@@ -43,4 +43,4 @@ Hotfix branches arise from the necessity to act immediately upon an undesired st
 
 The essence is that work of team members (on the develop branch) can continue, while another person is preparing a quick production fix.
 
-https://nvie.com/img/hotfix-branches@2x.png
+![](https://nvie.com/img/hotfix-branches@2x.png)
